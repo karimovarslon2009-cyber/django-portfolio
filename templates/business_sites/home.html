@@ -1,0 +1,28 @@
+{% extends "business_sites/base.html" %}
+{% load static %}
+{% block title %}{{ site.title }}: {{ site.hero }}{% endblock %}
+{% block content %}
+<section class="hero wrap">
+  <h1>{{ site.hero }}</h1>
+  <div class="hero-meta"><p class="lead">{{ site.description }}</p><a class="btn" href="{% url 'contact' %}">{{ site.labels.cta }}</a></div>
+</section>
+<section class="works wrap block">
+  <h2>Tanlangan ishlar</h2>
+  <ul class="index">
+    <li style="--c:#ff6b35;--c2:#ffd166"><a href="{% url 'contact' %}?project_type=Brend+ko%E2%80%98rinishi"><b>Choyxona brendi</b><span>Logotip va qadoq</span><i>2026</i></a><div class="poster" aria-hidden="true"><svg viewBox="0 0 200 260"><circle cx="100" cy="110" r="70" fill="var(--c2)"/><path d="M60 110h80v20a40 40 0 0 1-80 0z" fill="#101820"/></svg></div></li>
+    <li style="--c:#2b2bff;--c2:#bde0fe"><a href="{% url 'contact' %}?project_type=Veb-sayt+dizayni"><b>Fermer bozori sayti</b><span>Veb-sayt va buyurtma</span><i>2026</i></a><div class="poster" aria-hidden="true"><svg viewBox="0 0 200 260"><rect x="30" y="50" width="140" height="160" rx="10" fill="var(--c2)"/><rect x="46" y="70" width="108" height="16" fill="#101820"/><circle cx="80" cy="150" r="26" fill="#ff6b35"/><circle cx="130" cy="160" r="18" fill="#2a9d8f"/></svg></div></li>
+    <li style="--c:#2a9d8f;--c2:#e9f5db"><a href="{% url 'contact' %}?project_type=Menyu+va+bosma+materiallar"><b>Qahvaxona menyusi</b><span>Bosma menyu va vizitka</span><i>2025</i></a><div class="poster" aria-hidden="true"><svg viewBox="0 0 200 260"><rect x="50" y="40" width="100" height="180" fill="var(--c2)"/><path d="M66 80h68M66 110h50M66 140h68M66 170h40" stroke="#101820" stroke-width="8"/></svg></div></li>
+    <li style="--c:#101820;--c2:#ffd166"><a href="{% url 'contact' %}?project_type=Mahsulot+suratlari"><b>Qo‘lda yasalgan sopol</b><span>Mahsulot suratlari</span><i>2025</i></a><div class="poster" aria-hidden="true"><svg viewBox="0 0 200 260"><path d="M70 70h60l-6 30q24 20 18 60-6 40-52 40t-52-40q-6-40 18-60z" fill="var(--c2)"/></svg></div></li>
+  </ul>
+</section>
+<section class="wrap block">
+  <h2>Xizmatlar</h2>
+  {% include "business_sites/_items.html" %}
+</section>
+<section class="steps wrap block">
+  <h2>Ish qanday boradi</h2>
+  <ol><li><h3>Suhbat</h3><p>30 daqiqalik qo‘ng‘iroq: maqsad, auditoriya, muddat.</p></li><li><h3>Taklif</h3><p>Yozma smeta va bosqichlar rejasi.</p></li><li><h3>Eskizlar</h3><p>Ikki-uch yo‘nalish, siz tanlaysiz.</p></li><li><h3>Topshirish</h3><p>Barcha fayllar va qisqa qo‘llanma.</p></li></ol>
+</section>
+{% include "business_sites/_faq.html" %}
+{% include "business_sites/_visit.html" %}
+{% endblock %}
